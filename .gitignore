@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data (user-specific)
+data/screenshots/
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/calibration.json
+data/*_messages.txt
+
+# macOS
+.DS_Store
+
+# Compiled OCR binary (platform-specific, built from source)
+ocr_helper_bin
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
